@@ -1,0 +1,6 @@
+output/
+*.dSYM/
+codes
+codes_test
+hello
+.vscode/
